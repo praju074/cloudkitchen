@@ -1,0 +1,1 @@
+import{j as t}from"./index-CtaFng_E.js";import{E as o}from"./States-CWug-dFz.js";const e=()=>t.jsx("main",{className:"mx-auto max-w-3xl px-4 py-16",children:t.jsx(o,{title:"Restaurant not found",description:"This kitchen may no longer be available."})});export{e as notFoundComponent};
